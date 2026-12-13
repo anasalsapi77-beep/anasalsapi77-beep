@@ -39,7 +39,7 @@ A responsive front-end storefront demo built with HTML, CSS and vanilla JavaScri
 
 ## CV
 
-[View my updated CV](https://github.com/anasalsapi77-beep/Anas_Portfolio/blob/main/CV.md) · [View CV source](https://github.com/anasalsapi77-beep/Anas_Portfolio/blob/main/CV.md)
+[Download CV (PDF)](https://anasalsapi77-beep.github.io/Anas_Portfolio/CV.pdf) · [View CV source](https://github.com/anasalsapi77-beep/Anas_Portfolio/blob/main/CV.md)
 
 ---
 
