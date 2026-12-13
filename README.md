@@ -25,8 +25,8 @@ HTML and CSS are the web technologies used to structure and style my interfaces.
 
 ## Selected Projects
 
-### [Anas Portfolio](https://github.com/anasalsapi77-beep/Anas_Portfolio)
-A responsive single-page portfolio built with HTML, CSS and vanilla JavaScript. Includes mobile navigation, scroll interactions, reduced-motion support and project links.
+### [Evently](https://github.com/anasalsapi77-beep/Evently) · [Live preview](https://evently.anasalsapi77.workers.dev)
+A full-stack event discovery and ticket-booking platform built with React, TypeScript, Supabase and PostgreSQL, with attendee and organizer workflows and Stripe Connect integration. The public preview uses sample data only. One local Stripe test-mode checkout was verified after a manual webhook event resend; automatic webhook delivery and production payments remain unverified.
 
 ### [WARAQ Library Studio](https://github.com/anasalsapi77-beep/Waraq-Library-Studio)
 An Arabic-first full-stack library management application built with Python and SQLite. Includes a responsive RTL interface, role-aware manager/member workspaces, a searchable books-and-projects catalogue, borrowing and returns, due-date tracking and account settings. It is designed for local use and academic demonstration; it is not currently hosted as a public service.
